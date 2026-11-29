@@ -7,6 +7,5 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     for _ in range(steps):
         grad_x = 2*a*x + b
         x -= lr*grad_x
-
     return x
         
